@@ -1,0 +1,95 @@
+Create a modern, single-page website for a construction company named "SummitBuild Construction." Focus on a polished, trustworthy, and professional aesthetic with a mobile-first responsive layout. The design should feel solid and premium, using a color palette of deep blue (#0A2463), safety yellow (#FFD700), white, and dark gray.
+
+Core Technical & UX Requirements:
+
+Implement a sticky navigation bar at the top that remains visible while scrolling. It should contain: Logo, Home, Services, Projects, Why Us, Contact.
+
+The logo text is "SummitBuild".
+
+Use smooth scroll animations as the user navigates the page. Elements should fade in and slide up subtly as they enter the viewport.
+
+The entire design must be fully responsive for mobile devices, with a hamburger menu for the navigation on smaller screens.
+
+Page Structure & Content:
+
+1. Hero Section
+
+Large, full-width background image: a high-quality photo of a modern construction site or finished building.
+
+Overlay text: "Building Your Vision, Laying the Foundation for Tomorrow."
+
+A subtitle: "Commercial & Residential Construction Experts in Beirut."
+
+A prominent "Get a Free Quote" button.
+
+2. Services Section
+
+Title: "Our Services"
+
+Display 4 services in a grid (2x2 on mobile). Each service has an icon, a title, and a short description.
+
+Custom Home Building
+
+Commercial Construction
+
+Renovation & Remodeling
+
+Project Management
+
+3. Featured Projects Gallery
+
+Title: "Our Work"
+
+Show 3-4 project images in a horizontal scrollable gallery on mobile (grid on desktop).
+
+Each image should have a minimal overlay with the project name (e.g., "Verdant Villa," "Skyline Offices").
+
+4. "Why Choose Us?" Section
+
+Title: "Why SummitBuild?"
+
+Present these as 3 distinct cards or points with icons:
+
+Decades of Experience: Over 25 years building in Lebanon.
+
+Quality & Safety First: Adherence to the highest international standards.
+
+Transparent Process: Clear timelines, budgets, and constant communication.
+
+5. Contact & Location Section
+
+Split this section into two clear parts on desktop, stacked on mobile.
+
+Contact Form: Simple fields for Name, Email, Phone, and Message. A "Submit Inquiry" button.
+
+Location & Info:
+
+Address: "Beirut Central District, Beirut, Lebanon" (display with a 📍 icon).
+
+Phone: "+961 1 234 567" (with a click-to-call link on mobile).
+
+Email: "hello@summitbuild.lb"
+
+Embed a Google Maps placeholder/box showing a location in central Beirut.
+
+6. Footer
+
+Repeat the "SummitBuild" logo.
+
+Include social media icons/links for LinkedIn and Instagram.
+
+Copyright notice: "© 2024 SummitBuild Construction. All rights reserved."
+
+Design & Animation Notes:
+
+Use a strong, legible sans-serif font for headings and body text.
+
+Ensure generous padding and clean spacing, especially on mobile.
+
+The sticky nav should have a slight background blur/opacity effect when scrolled.
+
+Trigger animations (fade-in, slide-up) for sections, cards, and the project gallery as the user scrolls.
+
+All buttons and links must have clear, touch-friendly sizes on mobile.
+
+Deliverable: Provide the full HTML, CSS, and JavaScript code for this responsive, animated one-page website.
